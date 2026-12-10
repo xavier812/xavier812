@@ -25,7 +25,7 @@ I'm a software engineer based in Navi Mumbai, India. I work across frontend inte
 
 | Project | What it does | Technologies |
 | --- | --- | --- |
-| [Fieldroom Supply](https://github.com/xavier812/fieldroom-supply) | A demo storefront with a local support agent, simulated checkout and tracking, and a staff inbox. Passed 10 of 10 end-to-end checks. | Ollama, Qwen, Node.js, SQLite |
+| [Fieldroom Supply](https://github.com/xavier812/fieldroom-supply) ([demo](https://xavier812.github.io/fieldroom-supply/)) | A demo storefront with a local support agent, simulated checkout and tracking, and a staff inbox. Passed 10 of 10 end-to-end checks. | Ollama, Qwen, Node.js, SQLite |
 | [RevKan](https://github.com/xavier812/RevKan) | A Kanban application with workspaces, drag-and-drop boards, checklists, comments, and real-time updates. | React, TypeScript, Node.js, Socket.io, PostgreSQL, Prisma |
 | [RainInsight](https://github.com/xavier812/RainInsight-Rain-Prediction-and-Forecasting-) | A rainfall forecasting application that combines an LSTM model, weather APIs, charts, and interactive maps. | Python, Streamlit, Keras, pandas, Folium |
 | [Face Recognition Attendance](https://github.com/xavier812/Face-Recognition-Based-Attendance-Monitoring-System) | A Python attendance tool with face recognition and attendance records in Excel sheets. | Python, Computer Vision, Excel |
